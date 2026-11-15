@@ -1,0 +1,38 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Environment
+venv/
+env/
+plant_env/
+.venv/
+ENV/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Large raw datasets (not checked into Git)
+PlantVillage/
+PlantDoc/
+data/
+raw_data/
+*.zip
+*.tar.gz
+
+# Streamlit logs
+.streamlit/
+
+# OS specific
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scratch / temp
+scratch/
+tmp/
+*.log
