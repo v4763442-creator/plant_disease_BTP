@@ -14,77 +14,86 @@ def create_front_matter(doc):
     p_title = doc.add_paragraph()
     p_title.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_title.paragraph_format.space_before = Pt(0)
-    p_title.paragraph_format.space_after = Pt(12)
-    run_t = p_title.add_run("PLANT DISEASE PREDICTION USING LIGHTWEIGHT DEEP LEARNING ACROSS MULTIPLE CROP SPECIES\n")
+    p_title.paragraph_format.space_after = Pt(6)
+    p_title.paragraph_format.line_spacing = 1.15
+    run_t = p_title.add_run("PLANT DISEASE PREDICTION USING LIGHTWEIGHT DEEP LEARNING ACROSS MULTIPLE CROP SPECIES")
     run_t.font.name = "Times New Roman"
-    run_t.font.size = Pt(17)
+    run_t.font.size = Pt(15)
     run_t.bold = True
     run_t.font.color.rgb = RGBColor(16, 44, 87) # Deep academic navy
 
     p_sub = doc.add_paragraph()
     p_sub.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_sub.paragraph_format.space_after = Pt(14)
+    p_sub.paragraph_format.space_before = Pt(0)
+    p_sub.paragraph_format.space_after = Pt(4)
+    p_sub.paragraph_format.line_spacing = 1.15
     run_s1 = p_sub.add_run("A MINOR PROJECT REPORT\nFor\n")
     run_s1.font.name = "Times New Roman"
-    run_s1.font.size = Pt(13)
+    run_s1.font.size = Pt(11)
     run_s1.bold = True
     run_s2 = p_sub.add_run("B.TECH Project-I (CO401)\n\n")
     run_s2.font.name = "Times New Roman"
-    run_s2.font.size = Pt(14)
+    run_s2.font.size = Pt(12)
     run_s2.bold = True
     run_s3 = p_sub.add_run("SUBMITTED IN PARTIAL FULFILLMENT OF THE\nREQUIREMENTS FOR THE AWARD OF DEGREE OF\n\n")
     run_s3.font.name = "Times New Roman"
-    run_s3.font.size = Pt(11)
+    run_s3.font.size = Pt(9.5)
     run_s3.bold = True
-    run_s4 = p_sub.add_run("BACHELOR OF TECHNOLOGY\nIN\nCOMPUTER ENGINEERING\n")
+    run_s4 = p_sub.add_run("BACHELOR OF TECHNOLOGY\nIN\nCOMPUTER ENGINEERING")
     run_s4.font.name = "Times New Roman"
-    run_s4.font.size = Pt(14)
+    run_s4.font.size = Pt(12)
     run_s4.bold = True
 
     # DTU Logo
     p_logo = doc.add_paragraph()
     p_logo.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_logo.paragraph_format.space_before = Pt(4)
-    p_logo.paragraph_format.space_after = Pt(12)
+    p_logo.paragraph_format.space_before = Pt(2)
+    p_logo.paragraph_format.space_after = Pt(4)
     logo_path = get_asset_path("dtu_logo.png")
     if os.path.exists(logo_path):
-        p_logo.add_run().add_picture(logo_path, width=Inches(1.85))
+        p_logo.add_run().add_picture(logo_path, width=Inches(1.3))
 
     p_by = doc.add_paragraph()
     p_by.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_by.paragraph_format.space_after = Pt(8)
+    p_by.paragraph_format.space_before = Pt(0)
+    p_by.paragraph_format.space_after = Pt(4)
+    p_by.paragraph_format.line_spacing = 1.15
     run_by1 = p_by.add_run("SUBMITTED BY\n")
     run_by1.font.name = "Times New Roman"
-    run_by1.font.size = Pt(12)
+    run_by1.font.size = Pt(10.5)
     run_by1.bold = True
-    run_by2 = p_by.add_run("VIVEK (23/CS/465)\nYOGESH KUMAR (23/CS/478)\n\n")
+    run_by2 = p_by.add_run("VIVEK (23/CS/465)\nYOGESH KUMAR (23/CS/478)")
     run_by2.font.name = "Times New Roman"
-    run_by2.font.size = Pt(13)
+    run_by2.font.size = Pt(11.5)
     run_by2.bold = True
 
     p_sup = doc.add_paragraph()
     p_sup.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p_sup.paragraph_format.space_after = Pt(14)
+    p_sup.paragraph_format.space_before = Pt(0)
+    p_sup.paragraph_format.space_after = Pt(6)
+    p_sup.paragraph_format.line_spacing = 1.15
     run_sup1 = p_sup.add_run("Under the supervision of\n")
     run_sup1.font.name = "Times New Roman"
-    run_sup1.font.size = Pt(11)
-    run_sup2 = p_sup.add_run("Dr. Snigdha Agrawal\n")
+    run_sup1.font.size = Pt(10)
+    run_sup2 = p_sup.add_run("Dr. Snigdha Agrawal")
     run_sup2.font.name = "Times New Roman"
-    run_sup2.font.size = Pt(13)
+    run_sup2.font.size = Pt(12)
     run_sup2.bold = True
 
     p_dept = doc.add_paragraph()
     p_dept.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p_dept.paragraph_format.space_before = Pt(0)
     p_dept.paragraph_format.space_after = Pt(0)
+    p_dept.paragraph_format.line_spacing = 1.15
     run_dept = p_dept.add_run(
         "DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING\n"
         "DELHI TECHNOLOGICAL UNIVERSITY\n"
         "(Formerly, Delhi College of Engineering)\n"
         "Bawana Road, Delhi-110042\n"
-        "DECEMBER 2025"
+        "NOVEMBER 2026"
     )
     run_dept.font.name = "Times New Roman"
-    run_dept.font.size = Pt(11.5)
+    run_dept.font.size = Pt(10.5)
     run_dept.bold = True
 
     doc.add_page_break()
@@ -100,7 +109,7 @@ def create_front_matter(doc):
         "(Formerly Delhi College of Engineering)\n"
         "Shahbad Daulatpur, Bawana Road, Delhi - 110042\n"
         "Department of Computer Science and Engineering\n"
-        "Academic Year 2025-26"
+        "Academic Year 2026-27"
     )
     run_hdr.font.name = "Times New Roman"
     run_hdr.font.size = Pt(12)
@@ -150,7 +159,7 @@ def create_front_matter(doc):
 
     p_place = doc.add_paragraph()
     p_place.paragraph_format.space_after = Pt(4)
-    r_place = p_place.add_run("Place: New Delhi\nDate: December 2025")
+    r_place = p_place.add_run("Place: New Delhi\nDate: November 2026")
     r_place.font.name = "Times New Roman"
     r_place.font.size = Pt(12)
     r_place.bold = True
@@ -168,7 +177,7 @@ def create_front_matter(doc):
         "(Formerly Delhi College of Engineering)\n"
         "Shahbad Daulatpur, Bawana Road, Delhi - 110042\n"
         "Department of Computer Science and Engineering\n"
-        "Academic Year 2025-26"
+        "Academic Year 2026-27"
     )
     run_chdr.font.name = "Times New Roman"
     run_chdr.font.size = Pt(12)
@@ -213,7 +222,7 @@ def create_front_matter(doc):
 
     p_cert_dt = doc.add_paragraph()
     p_cert_dt.paragraph_format.space_after = Pt(0)
-    r_cert_dt = p_cert_dt.add_run("Place: New Delhi\nDate: December 2025")
+    r_cert_dt = p_cert_dt.add_run("Place: New Delhi\nDate: November 2026")
     r_cert_dt.font.name = "Times New Roman"
     r_cert_dt.font.size = Pt(12)
     r_cert_dt.bold = True
@@ -231,7 +240,7 @@ def create_front_matter(doc):
         "(Formerly Delhi College of Engineering)\n"
         "Shahbad Daulatpur, Bawana Road, Delhi - 110042\n"
         "Department of Computer Science and Engineering\n"
-        "Academic Year 2025-26"
+        "Academic Year 2026-27"
     )
     run_ahdr.font.name = "Times New Roman"
     run_ahdr.font.size = Pt(12)

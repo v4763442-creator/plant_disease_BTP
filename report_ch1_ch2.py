@@ -468,7 +468,7 @@ def add_chapter_2(doc):
         ("Too et al. (2019) [10]", "VGG16, DenseNet-121", "PlantVillage (38 classes)", "99.75%", "138M / 8M", "Very Poor (528 MB)", "Overparameterized; black-box opacity; no field testing"),
         ("Singh et al. (2020) [22]", "Faster R-CNN, VGG16", "PlantDoc (Field)", "70.53%", "138M", "Infeasible", "High field error rate; severe compute bottleneck on mobile"),
         ("Chen et al. (2021) [24]", "MobileNetV2", "Rice Leaf Dataset", "94.20%", "3.4M", "Moderate", "Single crop focus; lacked visual explainability integration"),
-        ("Our Proposed Study (2025)", "MobileNetV3-Small & EfficientNet-B0", "PlantVillage (20,638) + PlantDoc", "91.50% / 94.18%", "1.53M / 4.03M", "Superior (5.98 MB, 7.59 ms)", "Evaluated noise stress, Grad-CAM XAI, and deployed on offline Streamlit CPU")
+        ("Our Proposed Study (2026)", "MobileNetV3-Small & EfficientNet-B0", "PlantVillage (20,638) + PlantDoc", "91.50% / 94.18%", "1.53M / 4.03M", "Superior (5.98 MB, 7.59 ms)", "Evaluated noise stress, Grad-CAM XAI, and deployed on offline Streamlit CPU")
     ]
 
     t_lit = doc.add_table(rows=len(lit_data), cols=7)

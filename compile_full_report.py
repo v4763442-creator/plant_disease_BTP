@@ -34,15 +34,10 @@ def build_document():
     normal_style.paragraph_format.line_spacing = 1.5
     normal_style.paragraph_format.space_after = Pt(6)
 
-    # Configure headers and footers
+    # Configure headers and footers (Header omitted as requested)
     header = section.header
     p_hdr = header.paragraphs[0]
-    p_hdr.text = "DTU Minor Project Report (CO401) | Plant Disease Prediction Using Lightweight Deep Learning"
-    p_hdr.alignment = WD_ALIGN_PARAGRAPH.RIGHT
-    p_hdr.runs[0].font.name = "Times New Roman"
-    p_hdr.runs[0].font.size = Pt(8.5)
-    p_hdr.runs[0].font.italic = True
-    p_hdr.runs[0].font.color.rgb = RGBColor(120, 120, 120)
+    p_hdr.text = "" # Omit running top header across all pages
 
     footer = section.footer
     p_ftr = footer.paragraphs[0]
